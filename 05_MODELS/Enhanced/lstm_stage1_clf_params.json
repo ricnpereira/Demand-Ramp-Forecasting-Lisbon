@@ -1,0 +1,11 @@
+{
+  "model": "lstm",
+  "best_penalised_pr_auc": 0.8098231425369966,
+  "params": {
+    "hidden_size": 128,
+    "num_layers": 2,
+    "dropout": 0.2960251710605903,
+    "lr": 0.007737436933930359,
+    "batch_size": 64
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "random_forest",
+  "best_penalised_mae": 81239.75820229582,
+  "params": {
+    "n_estimators": 231,
+    "max_depth": 12,
+    "min_samples_leaf": 1,
+    "min_samples_split": 28,
+    "max_features": 0.29882494108421753,
+    "max_samples": 0.8201776468725266,
+    "min_impurity_decrease": 0.0013428380479637604
+  }
+}

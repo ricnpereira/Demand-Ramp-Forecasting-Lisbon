@@ -1,0 +1,13 @@
+{
+  "model": "random_forest",
+  "best_penalised_pr_auc": 0.692596456304239,
+  "params": {
+    "n_estimators": 419,
+    "max_depth": 12,
+    "min_samples_leaf": 8,
+    "min_samples_split": 7,
+    "max_features": 0.47708099834991397,
+    "max_samples": 0.6650948615077363,
+    "criterion": "entropy"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "model": "lstm",
+  "best_penalised_mae": 80377.25578125,
+  "params": {
+    "hidden_size": 64,
+    "num_layers": 2,
+    "dropout": 0.20291653882070046,
+    "lr": 0.002927330947340086,
+    "batch_size": 64
+  }
+}

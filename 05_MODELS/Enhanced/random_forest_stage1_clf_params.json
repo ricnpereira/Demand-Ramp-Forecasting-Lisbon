@@ -1,0 +1,13 @@
+{
+  "model": "random_forest",
+  "best_penalised_pr_auc": 0.8292531813673577,
+  "params": {
+    "n_estimators": 560,
+    "max_depth": 12,
+    "min_samples_leaf": 3,
+    "min_samples_split": 5,
+    "max_features": 0.4647080858469189,
+    "max_samples": 0.6752895735100111,
+    "criterion": "log_loss"
+  }
+}

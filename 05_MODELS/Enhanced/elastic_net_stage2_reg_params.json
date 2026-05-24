@@ -1,0 +1,8 @@
+{
+  "model": "elastic_net",
+  "best_penalised_mae": 100729.581644932,
+  "params": {
+    "alpha": 0.023156310630635755,
+    "l1_ratio": 0.6123337773489039
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "model": "xgboost",
+  "best_penalised_mae": 83482.10979834819,
+  "params": {
+    "n_estimators": 1054,
+    "max_depth": 5,
+    "learning_rate": 0.0058944612213965766,
+    "subsample": 0.9362776686279425,
+    "colsample_bytree": 0.9782236246907429,
+    "min_child_weight": 2,
+    "reg_lambda": 0.010664344644896483,
+    "reg_alpha": 1.640771414602883e-06,
+    "gamma": 0.5893917385735433
+  }
+}

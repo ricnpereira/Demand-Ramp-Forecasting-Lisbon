@@ -1,0 +1,16 @@
+{
+  "model": "lightgbm",
+  "best_penalised_mae": 77668.30395054673,
+  "params": {
+    "n_estimators": 1210,
+    "learning_rate": 0.04968250558861894,
+    "num_leaves": 36,
+    "max_depth": 12,
+    "min_child_samples": 8,
+    "subsample": 0.5527554301642175,
+    "colsample_bytree": 0.9172270450896381,
+    "reg_alpha": 0.005642305919504214,
+    "reg_lambda": 2.2790104231124928e-08,
+    "min_split_gain": 3.047563049291587
+  }
+}

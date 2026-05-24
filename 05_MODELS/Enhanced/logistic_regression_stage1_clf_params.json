@@ -1,0 +1,9 @@
+{
+  "model": "logistic_regression",
+  "best_penalised_pr_auc": 0.6289487266436586,
+  "params": {
+    "C": 0.417007536048092,
+    "solver": "saga",
+    "penalty": "l2"
+  }
+}

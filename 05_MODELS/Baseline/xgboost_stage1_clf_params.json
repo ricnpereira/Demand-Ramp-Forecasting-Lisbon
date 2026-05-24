@@ -1,0 +1,14 @@
+{
+  "model": "xgboost",
+  "best_penalised_pr_auc": 0.7052583343448832,
+  "params": {
+    "n_estimators": 474,
+    "max_depth": 6,
+    "learning_rate": 0.02339843174375447,
+    "subsample": 0.6298435289371591,
+    "colsample_bytree": 0.5251851978753767,
+    "min_child_weight": 48,
+    "reg_lambda": 1.4034050080576874e-07,
+    "reg_alpha": 0.0007998291871315554
+  }
+}
